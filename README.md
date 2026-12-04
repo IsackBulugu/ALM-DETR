@@ -60,6 +60,5 @@ python figures.py --figure 7 --baseline runs/base/features.npz --proposed runs/e
 
 For Figure 7 provide four matching paths in each list for four rows; same image and letterbox size for both models. Figure 8 uses stride-8 LAAM and AMFM target grid, with Gaussian target defaults matching full configuration. Change target settings if training config differs. Use only verified annotations and actual trained checkpoints.
 
-## Publication and release
 
-Before public release, verify authorship, institutional permissions, dataset rights, license and exact architecture alignment. No license granted yet; choose one with co-authors. Cite Zhao et al., *DETRs Beat YOLOs on Real-time Object Detection*, CVPR 2024, for the inspiration. Manuscript citation pending. Never substitute hypothetical tables for measured results.
+ 
