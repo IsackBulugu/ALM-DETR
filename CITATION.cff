@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this research software if used; manuscript citation pending."
+title: "ALM-DETR: lesion-aware multi-scale detection transformer"
+type: software
+authors:
+  - family-names: Bulugu
+    given-names: Isack Emmanuel
+version: 0.1.0
