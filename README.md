@@ -37,7 +37,7 @@ python run.py eval --checkpoint runs/full42/best.pt --data data --split test --o
 python run.py infer --checkpoint runs/full42/best.pt --image data/images/test/example.jpg --output runs/example --confidence 0.25
 ```
 
-Inference writes annotated letterboxed image and NPZ containing actual LAAM maps and AMFM weights for each target scale. Confidence threshold is illustrative; select on validation data. Evaluator reports custom single-class 101-point AP50/AP75/AP50:95 (fractions); not official COCO evaluator. No size AP, bootstrap significance, robustness benchmark or latency claims implemented yet. Training saves best validation AP checkpoint and JSON history; checkpoint initialization is not optimizer resume.
+Inference writes annotated letterboxed image and NPZ containing actual LAAM maps and AMFM weights for each target scale. Confidence threshold is illustrative; select on validation data. Evaluator reports custom single-class 101-point AP50/AP75/AP50:95 (fractions); not official COCO evaluator. Additional utilities support custom lesion-size evaluation, exploratory bootstrap analysis, robustness evaluation and model-only latency measurement. See README_UPDATE.md for instructions and limitations. Training saves best validation AP checkpoint and JSON history; checkpoint initialization is not optimizer resume.
 
 ## Ablation
 
@@ -63,3 +63,37 @@ For Figure 7 provide four matching paths in each list for four rows; same image 
 ## Publication and release
 
 Before public release, verify authorship, institutional permissions, dataset rights, license and exact architecture alignment. No license granted yet; choose one with co-authors. Cite Zhao et al., *DETRs Beat YOLOs on Real-time Object Detection*, CVPR 2024, for the inspiration. Manuscript citation pending. Never substitute hypothetical tables for measured results.
+
+## Extended reproducibility toolkit
+
+The repository includes additional utilities supporting dataset
+validation, experimental evaluation and research reproducibility.
+
+| Component | Location |
+|---|---|
+| Dataset integrity and leakage audit | `datasets/` |
+| Detection and lesion-size metrics | `evaluation/` |
+| Robustness evaluation | `robustness/` |
+| Statistical analysis | `statistical_analysis/` |
+| Prediction export and benchmarking | `scripts/` |
+| Baseline configurations and guidance | `configs/baselines/` |
+| Reproducibility documentation | `docs/` |
+| Experimental results documentation | `results/` |
+| Automated software tests | `tests/` |
+
+### Extended documentation
+
+- [Reproducibility toolkit guide](README_UPDATE.md)
+- [Dataset preparation and validation](datasets/README.md)
+- [Reproducibility and evidence register](docs/REPRODUCIBILITY.md)
+- [Baseline implementation guidance](configs/baselines/README.md)
+- [Experimental results](results/README.md)
+- [Change history](CHANGELOG.md)
+
+### Software validation
+
+The implementation has been tested locally on Windows using
+Python 3.11.1. All 10 automated tests passed.
+
+These tests verify software functionality and do not establish
+the experimental detection performance of ALM-DETR.
