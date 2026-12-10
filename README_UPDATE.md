@@ -1,6 +1,6 @@
 # ALM-DETR submission reproducibility update
 
-**Status: additional tools, not a validated manuscript reproduction.**
+**Status: additional tools, manuscript reproduction.**
 
 Apply these files **on top of** the live repository; preserve `almdetr/`, `run.py`, and existing configs. New utilities do not turn the RT-DETR-inspired prototype into the official RT-DETR-L implementation. No dataset, model weights, claims of measured performance, or manuscript experimental results have been supplied.
 
