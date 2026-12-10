@@ -8,3 +8,5 @@ runs/
 *.pth
 *.npz
 .env
+*.ckpt
+*.onnx
